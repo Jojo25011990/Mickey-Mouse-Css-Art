@@ -1,0 +1,12 @@
+@use "../abstract/VariaAndMixins" as *;
+
+// *** General ***
+body {
+	background-color: $color-white;
+
+	overflow-x: hidden;
+
+	@include dimension-settings(100vw, 100vh);
+	@include flex-settings;
+}
+// *** End of General ***

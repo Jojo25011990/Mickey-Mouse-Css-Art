@@ -1,0 +1,59 @@
+// *** Variables ***
+$color-white: #fff;
+$color-dark: #333;
+
+$color-red: #ff0000;
+
+$color-skin: #ffcc99;
+
+// *** End of Variables ***
+
+// *** Mixins ***
+@mixin position-settings(
+	$position,
+	$top: null,
+	$left: null,
+	$right: null,
+	$bottom: null,
+	$z: null
+) {
+	position: $position;
+
+	@if $top != null {
+		top: $top;
+	}
+	@if $left != null {
+		left: $left;
+	}
+	@if $right != null {
+		right: $right;
+	}
+	@if $bottom != null {
+		bottom: $bottom;
+	}
+	@if $z != null {
+		z-index: $z;
+	}
+}
+
+@mixin flex-settings(
+	$direction: row,
+	$justify: center,
+	$align: center,
+	$gap: null
+) {
+	display: flex;
+	flex-direction: $direction;
+	justify-content: $justify;
+	align-items: $align;
+
+	@if $gap {
+		gap: $gap;
+	}
+}
+
+@mixin dimension-settings($width, $height) {
+	width: $width;
+	height: $height;
+}
+// *** End of Mixins ***

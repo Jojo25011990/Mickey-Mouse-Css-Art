@@ -1,0 +1,300 @@
+body {
+  background-color: #fff;
+  overflow-x: hidden;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+
+.mickey__head {
+  transform: translate(-50%, -65%);
+  border-radius: 18rem 18rem 15rem 15rem;
+  background-color: #333;
+  width: 470px;
+  height: 450px;
+  position: absolute;
+  top: 65%;
+  left: 50%;
+  z-index: 4;
+}
+.mickey__head-01 {
+  transform: rotate(10deg);
+  border-radius: 120%;
+  background-color: #ffcc99;
+  width: 195px;
+  height: 350px;
+  position: absolute;
+  top: 1.4rem;
+  left: 4rem;
+  z-index: 5;
+}
+.mickey__head-02 {
+  transform: rotate(-10deg);
+  border-radius: 120%;
+  background-color: #ffcc99;
+  width: 195px;
+  height: 350px;
+  position: absolute;
+  top: 1.4rem;
+  right: 4rem;
+  z-index: 5;
+}
+.mickey__head-bottom-01 {
+  transform: rotate(110deg);
+  background-color: #ffcc99;
+  border: 7px solid #333;
+  border-radius: 70%;
+  border-top-color: transparent;
+  border-left-color: transparent;
+  width: 210px;
+  height: 350px;
+  position: absolute;
+  left: 205px;
+  bottom: -40px;
+  z-index: 5;
+}
+.mickey__head-bottom-02 {
+  transform: rotate(-110deg);
+  background-color: #ffcc99;
+  border: 7px solid #333;
+  border-radius: 70%;
+  border-top-color: transparent;
+  border-right-color: transparent;
+  width: 210px;
+  height: 350px;
+  position: absolute;
+  right: 205px;
+  bottom: -40px;
+  z-index: 5;
+}
+
+.mickey__ear {
+  border-radius: 50%;
+  background-color: #333;
+  width: 300px;
+  height: 275px;
+  position: absolute;
+  top: 1.5rem;
+}
+.mickey__ear-left {
+  transform: rotate(129deg);
+  left: -0.5rem;
+}
+.mickey__ear-right {
+  transform: rotate(-129deg);
+  right: -0.5rem;
+}
+
+.mickey__nose {
+  transform: translate(-50%, -17.8%);
+  border-radius: 50%;
+  background-color: #333;
+  width: 160px;
+  height: 110px;
+  position: absolute;
+  left: 50%;
+  bottom: 17.8%;
+  z-index: 20;
+}
+.mickey__nose::before {
+  content: "";
+  transform: translateX(-50%);
+  background-color: #fff;
+  border-radius: 50%;
+  width: 65px;
+  height: 38px;
+  position: absolute;
+  top: 5px;
+  left: 50%;
+}
+
+.mickey__eye {
+  border: 7px solid #333;
+  border-radius: 50%;
+  background-color: #fff;
+  width: 60px;
+  height: 150px;
+  position: absolute;
+  top: 41.5%;
+  z-index: 20;
+}
+.mickey__eye-left {
+  transform: rotate(-3deg);
+  left: 39.5%;
+}
+.mickey__eye-left::before {
+  content: "";
+  border-radius: 50%;
+  background-color: #333;
+  width: 45px;
+  height: 70px;
+  position: absolute;
+  right: 1px;
+  bottom: -2px;
+}
+.mickey__eye-left::after {
+  content: "";
+  border-radius: 50%;
+  background-color: #fff;
+  width: 20px;
+  height: 30px;
+  position: absolute;
+  left: 20px;
+  bottom: 37px;
+}
+.mickey__eye-right {
+  transform: rotate(3deg);
+  right: 39.5%;
+}
+.mickey__eye-right::before {
+  content: "";
+  border-radius: 50%;
+  background-color: #333;
+  width: 45px;
+  height: 70px;
+  position: absolute;
+  left: 1px;
+  bottom: -2px;
+}
+.mickey__eye-right::after {
+  content: "";
+  border-radius: 50%;
+  background-color: #fff;
+  width: 20px;
+  height: 30px;
+  position: absolute;
+  right: 20px;
+  bottom: 37px;
+}
+.mickey__eye-line {
+  transform: translateX(-50%) rotate(0);
+  background-color: transparent;
+  border-radius: 120%;
+  border-top: 8px solid #333;
+  border-left: 8px solid transparent;
+  border-right: 8px solid transparent;
+  width: 180px;
+  height: 100px;
+  position: absolute;
+  top: 62%;
+  left: 50%;
+  z-index: 20;
+}
+
+.mickey__chin {
+  transform: translateX(-50%) rotate(0);
+  background-color: #ffcc99;
+  border-radius: 50%/0 0 100% 100%;
+  border-bottom: 8px solid #333;
+  border-left: 8px solid transparent;
+  border-right: 8px solid transparent;
+  width: 315px;
+  height: 275px;
+  position: absolute;
+  left: 50%;
+  bottom: -4px;
+  z-index: 5;
+}
+
+.mickey__mouth {
+  transform: translateX(-50%);
+  border-top: 0 solid transparent;
+  border-left: 0 solid transparent;
+  border-right: 0 solid transparent;
+  border-bottom: 75px solid #333;
+  border-bottom-left-radius: 100px;
+  border-bottom-right-radius: 100px;
+  width: 200px;
+  height: 250px;
+  position: absolute;
+  left: 50%;
+  bottom: 11px;
+  z-index: 50;
+}
+.mickey__mouth-tongue-01 {
+  transform: rotate(65deg);
+  background-color: #ff0000;
+  border-radius: 200px 0 200px 0;
+  width: 50px;
+  height: 50px;
+  position: absolute;
+  left: 54px;
+  bottom: -61px;
+}
+.mickey__mouth-tongue-02 {
+  transform: rotate(-65deg);
+  background-color: #ff0000;
+  border-radius: 0 200px 0 200px;
+  width: 50px;
+  height: 50px;
+  position: absolute;
+  right: 54px;
+  bottom: -61px;
+}
+.mickey__mouth-tongue-03 {
+  transform: translateX(-50%);
+  border-top: 0 solid transparent;
+  border-left: 0 solid transparent;
+  border-right: 0 solid transparent;
+  border-bottom: 35px solid #ff0000;
+  border-bottom-left-radius: 100px;
+  border-bottom-right-radius: 100px;
+  width: 108px;
+  height: 10px;
+  position: absolute;
+  left: 50%;
+  bottom: -69px;
+}
+.mickey__mouth-line-01 {
+  transform: translateX(-50%) rotate(0);
+  background-color: transparent;
+  border-radius: 120%;
+  border-bottom: 8px solid #333;
+  border-left: 8px solid transparent;
+  border-right: 8px solid transparent;
+  border-top: transparent;
+  width: 500px;
+  height: 600px;
+  position: absolute;
+  left: 50%;
+  bottom: 80px;
+  z-index: 20;
+}
+.mickey__mouth-line-02 {
+  transform: rotate(-40deg);
+  background-color: transparent;
+  border-radius: 50% 50% 0 0;
+  border: 10px solid #333;
+  border-bottom: transparent;
+  border-left: transparent;
+  border-right: transparent;
+  width: 50px;
+  height: 5px;
+  position: absolute;
+  left: 176px;
+  bottom: 157.7px;
+  z-index: 20;
+}
+.mickey__mouth-line-03 {
+  transform: rotate(40deg);
+  border-radius: 50% 50% 0 0;
+  border: 10px solid #333;
+  border-bottom: transparent;
+  border-left: transparent;
+  border-right: transparent;
+  width: 50px;
+  height: 5px;
+  position: absolute;
+  right: 176px;
+  bottom: 157.7px;
+  z-index: 20;
+}
+
+.mickey {
+  position: relative;
+  width: 750px;
+  height: 750px;
+}

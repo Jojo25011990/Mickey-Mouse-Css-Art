@@ -1,0 +1,95 @@
+@use "../abstract/VariaAndMixins" as *;
+
+// *** Eyes ***
+.mickey__eye {
+	border: 7px solid $color-dark;
+	border-radius: 50%;
+
+	background-color: $color-white;
+
+	@include dimension-settings(60px, 150px);
+	@include position-settings(absolute, 41.5%, $z: 20);
+
+	&-left {
+		transform: rotate(-3deg);
+
+		@include position-settings(null, $left: 39.5%);
+
+		&::before {
+			content: "";
+
+			border-radius: 50%;
+
+			background-color: $color-dark;
+
+			@include dimension-settings(45px, 70px);
+			@include position-settings(absolute, $bottom: -2px, $right: 1px);
+		}
+
+		&::after {
+			content: "";
+
+			border-radius: 50%;
+
+			background-color: $color-white;
+
+			@include dimension-settings(20px, 30px);
+			@include position-settings(absolute, $bottom: 37px, $left: 20px);
+		}
+	}
+
+	&-right {
+		transform: rotate(3deg);
+
+		@include position-settings(null, $right: 39.5%);
+
+		&::before {
+			content: "";
+
+			border-radius: 50%;
+
+			background-color: $color-dark;
+
+			@include dimension-settings(45px, 70px);
+			@include position-settings(absolute, $bottom: -2px, $left: 1px);
+		}
+
+		&::after {
+			content: "";
+
+			border-radius: 50%;
+
+			background-color: $color-white;
+
+			@include dimension-settings(20px, 30px);
+			@include position-settings(absolute, $bottom: 37px, $right: 20px);
+		}
+	}
+
+	// *** Eye Line ***
+	&-line {
+		transform: translateX(-50%) rotate(0);
+
+		background-color: transparent;
+
+		border-radius: 120%;
+
+		border: {
+			top: 8px solid $color-dark;
+			left: 8px solid transparent;
+			right: 8px solid transparent;
+		}
+
+		@include dimension-settings(180px, 100px);
+		@include position-settings(
+			absolute,
+			62%,
+			50%,
+			null,
+			null,
+			20
+		); // last value is z-index ..
+	}
+	// *** End of Eye Line ***
+}
+// *** End of Eyes ***

@@ -1,0 +1,17 @@
+@use "../abstract/VariaAndMixins" as *;
+
+// *** Chin ***
+.mickey__chin {
+	transform: translateX(-50%) rotate(0);
+
+	background-color: $color-skin;
+
+	border-radius: 50%/0 0 100% 100%;
+
+	border-bottom: 8px solid $color-dark;
+	border-left: 8px solid transparent;
+	border-right: 8px solid transparent;
+
+	@include dimension-settings(315px, 275px);
+	@include position-settings(absolute, null, 50%, null, -4px, 5);
+}

@@ -1,0 +1,25 @@
+@use "../abstract/VariaAndMixins" as *;
+
+// *** Nose ***
+.mickey__nose {
+	transform: translate(-50%, -17.8%);
+
+	border-radius: 50%;
+	background-color: $color-dark;
+
+	@include dimension-settings(160px, 110px);
+	@include position-settings(absolute, $bottom: 17.8%, $left: 50%, $z: 20);
+
+	&::before {
+		content: "";
+
+		transform: translateX(-50%);
+
+		background-color: $color-white;
+		border-radius: 50%;
+
+		@include dimension-settings(65px, 38px);
+		@include position-settings(absolute, 5px, 50%);
+	}
+}
+// *** End of Nose ***

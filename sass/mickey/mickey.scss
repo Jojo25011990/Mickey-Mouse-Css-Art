@@ -1,0 +1,16 @@
+@use "../abstract/VariaAndMixins" as *;
+
+@forward "./mickey-head";
+@forward "./mickey-ears";
+@forward "./mickey-nose";
+@forward "./mickey-eyes";
+@forward "./mickey-chin";
+@forward "./mickey-mouth";
+
+// *** Mickey Mouse Css Art Face ***
+.mickey {
+	position: relative;
+
+	@include dimension-settings(750px, 750px);
+}
+// *** End of Mickey Mouse Css Art Face ***

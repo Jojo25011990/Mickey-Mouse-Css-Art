@@ -1,0 +1,71 @@
+@use "../abstract/VariaAndMixins" as *;
+
+// *** Head ***
+.mickey__head {
+	transform: translate(-50%, -65%);
+
+	border-radius: 18rem 18rem 15rem 15rem;
+	background-color: $color-dark;
+
+	@include dimension-settings(470px, 450px);
+	@include position-settings(absolute, 65%, 50%, $z: 4);
+
+	&-01 {
+		transform: rotate(10deg);
+
+		border-radius: 120%;
+		background-color: $color-skin;
+
+		@include dimension-settings(195px, 350px);
+		@include position-settings(absolute, 1.4rem, 4rem, $z: 5);
+	}
+
+	&-02 {
+		transform: rotate(-10deg);
+
+		border-radius: 120%;
+		background-color: $color-skin;
+
+		@include dimension-settings(195px, 350px);
+		@include position-settings(absolute, 1.4rem, $right: 4rem, $z: 5);
+	}
+	// *** Head Bottom ***
+	&-bottom-01 {
+		transform: rotate(110deg);
+
+		background-color: $color-skin;
+
+		border: 7px solid $color-dark;
+		border-radius: 70%;
+		border-top-color: transparent;
+		border-left-color: transparent;
+
+		@include dimension-settings(210px, 350px);
+		@include position-settings(
+			absolute,
+			$bottom: -40px,
+			$left: 205px,
+			$z: 5
+		);
+	}
+
+	&-bottom-02 {
+		transform: rotate(-110deg);
+		background-color: $color-skin;
+
+		border: 7px solid $color-dark;
+		border-radius: 70%;
+		border-top-color: transparent;
+		border-right-color: transparent;
+
+		@include dimension-settings(210px, 350px);
+		@include position-settings(
+			absolute,
+			$bottom: -40px,
+			$right: 205px,
+			$z: 5
+		);
+	}
+	// *** End of Head Bottom ***
+}
+// *** End of Head ***

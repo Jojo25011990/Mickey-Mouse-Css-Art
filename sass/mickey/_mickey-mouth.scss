@@ -1,0 +1,105 @@
+@use "../abstract/VariaAndMixins" as *;
+
+// *** Mouth ***
+.mickey__mouth {
+	transform: translateX(-50%);
+
+	border-top: 0 solid transparent;
+	border-left: 0 solid transparent;
+	border-right: 0 solid transparent;
+	border-bottom: 75px solid $color-dark;
+
+	border-bottom-left-radius: 100px;
+	border-bottom-right-radius: 100px;
+
+	@include dimension-settings(200px, 250px);
+	@include position-settings(absolute, null, 50%, null, 11px, 50);
+
+	&-tongue-01 {
+		transform: rotate(65deg);
+
+		background-color: $color-red;
+
+		border-radius: 200px 0 200px 0;
+
+		@include dimension-settings(50px, 50px);
+		@include position-settings(absolute, null, 54px, null, -61px);
+	}
+
+	&-tongue-02 {
+		transform: rotate(-65deg);
+
+		background-color: $color-red;
+
+		border-radius: 0 200px 0 200px;
+
+		@include dimension-settings(50px, 50px);
+		@include position-settings(absolute, null, null, 54px, -61px);
+	}
+
+	&-tongue-03 {
+		transform: translateX(-50%);
+
+		border-top: 0 solid transparent;
+		border-left: 0 solid transparent;
+		border-right: 0 solid transparent;
+		border-bottom: 35px solid $color-red;
+
+		border-bottom-left-radius: 100px;
+		border-bottom-right-radius: 100px;
+
+		@include dimension-settings(108px, 10px);
+		@include position-settings(absolute, null, 50%, null, -69px);
+	}
+
+	// *** Mouth Line***
+	&-line-01 {
+		transform: translateX(-50%) rotate(0);
+
+		background-color: transparent;
+
+		border-radius: 120%;
+
+		border-bottom: 8px solid $color-dark;
+		border-left: 8px solid transparent;
+		border-right: 8px solid transparent;
+		border-top: transparent;
+
+		@include dimension-settings(500px, 600px);
+		@include position-settings(absolute, null, 50%, null, 80px, 20);
+	}
+
+	&-line-02 {
+		transform: rotate(-40deg);
+
+		background-color: transparent;
+
+		border-radius: 50% 50% 0 0;
+
+		border: 10px solid $color-dark;
+
+		border-bottom: transparent;
+		border-left: transparent;
+		border-right: transparent;
+
+		@include dimension-settings(50px, 5px);
+		@include position-settings(absolute, null, 176px, null, 157.7px, 20);
+	}
+
+	&-line-03 {
+		transform: rotate(40deg);
+
+		border-radius: 50% 50% 0 0;
+
+		border: 10px solid $color-dark;
+
+		border-bottom: transparent;
+		border-left: transparent;
+		border-right: transparent;
+
+		@include dimension-settings(50px, 5px);
+		@include position-settings(absolute, null, null, 176px, 157.7px, 20);
+	}
+	// *** End of Mouth Line ***
+}
+// *** End of Mouth ***
